@@ -1,0 +1,422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="составЗаказаBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>314, 17</value>
+  </metadata>
+  <metadata name="база_данных_доставки_еды_2_версияDataSet.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="состав_ЗаказаTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>517, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAd3cAAAEACABgQwAAFgAAACgAAAB3AAAA7gAAAAEACAAAAAAAyDcAAMMOAADDDgAAAAEAAAAB
+        AACrq6sAnZ2dAIqKigCDg4MAi4uLAJ6engCsrKwAsLCwAJaWlgA+Pj4AAAAAAEtLSwCjo6MAVFRUAKio
+        qAAMDAwAAQEBAAMDAwAsLCwAmZmZAHBwcAA0NDQABQUFAAYGBgAEBAQATExMAIGBgQBDQ0MAmpqaADU1
+        NQBjY2MAjY2NAH19fQBZWVkAKSkpALS0tABzc3MACgoKAK2trQCPj48Ad3d3AK+vrwBPT08ABwcHAKam
+        pgCcnJwAe3t7AFpaWgCfn58AU1NTAFBQUACJiYkAAgICABoaGgA5OTkAIyMjAHR0dABubm4AlZWVAAgI
+        CABfX18AjIyMAK6urgBxcXEAh4eHAIWFhQBra2sAXFxcADw8PACRkZEAMTExAC8vLwCkpKQATk5OAH9/
+        fwCCgoIAYWFhACcnJwBEREQAl5eXAJubmwBtbW0AR0dHAF1dXQCQkJAALS0tACUlJQBNTU0ANzc3AEZG
+        RgBpaWkAOjo6AGVlZQArKysASEhIAFtbWwAhISEAIiIiAEFBQQA/Pz8AKCgoAFFRUQAVFRUAQEBAAH5+
+        fgCAgIAAhISEAGJiYgBeXl4AdnZ2AI6OjgAUFBQAZ2dnAHx8fAA2NjYADw8PAGxsbAA9PT0AICAgALKy
+        sgBvb28AMjIyAB4eHgA7OzsAlJSUAKenpwAuLi4AiIiIABISEgClpaUAmJiYAB0dHQBqamoAGRkZAKGh
+        oQAmJiYAYGBgAEpKSgAODg4AQkJCAHh4eAAREREAZGRkABcXFwCGhoYAqqqqAHl5eQAzMzMAV1dXAFVV
+        VQAqKioAoKCgAHp6egBycnIAaGhoAGZmZgCSkpIAk5OTAHV1dQBJSUkAODg4AEVFRQAkJCQAs7OzAKKi
+        ogCpqakAUlJSABwcHABWVlYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqakzcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFx
+        cXGSnp6enp6enm2enp6enp6enp5tnp6ebW0ojJIuLi4uLi4gM6mpqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampWgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoK
+        CgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgpCqamRCqido6mpqampqampqampqamp
+        qampqakAqampqampqampqampqampqammChgYERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFxcKQqmpIQoKCjteaqmpqampqampqamp
+        qampqakAqampqampqampqampqampqQgKGBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgQCqmpqXkKNAoKCgoKpgepqampqamp
+        qampqakAqampqampqampqampqampqWQKNBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYXCmipqaljChYWETQKCkupqampqamp
+        qampqakAqampqampqampqampqampqQoRERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCpWpqampWQo7FwoKbqmpqampqamp
+        qampqakAqampqampqampqampqampqQoRERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWClepqampqTIKCgoIqakpqampqamp
+        qampqakAqampqampqampqampqampqQo0ERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCmWpqQqpqalfCkipqX0Kqampqamp
+        qampqakAqampqampqampqampqampqQoKERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCg2pqQo1qampqampUAoKqampqamp
+        qampqakAqampqampqampqampqampqacKERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCpSpqQoKlqmpqalPCgoKqampqamp
+        qampqakAqampqampqampqampqampqTIKERERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWClOpqQoRCm+pqQIKCgoKqampqamp
+        qampqakAqampqampqampqampqampqRQKNBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCh6pqQoQGAoilAoREQp5qampqamp
+        qampqakAqampqampqampqampqampqQQKNBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCoSpqQoQERYKChgREQqmqampqamp
+        qampqakAqampqampqampqampqampqRwKNBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCnipqQoQEREREREREQpRqampqamp
+        qampqakAqampqampqampqampqampqaUKNBERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCpmpqQo0ERERERERFgpBqampqamp
+        qampqakAqampqampqampqampqampqakKChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCpKpqQo0ERERERERGAoIqampqamp
+        qampqakAqampqampqampqampqampqakKChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCi6pqQoREREREREREQoFqampqamp
+        qampqakAqampqampqampqampqampqakKChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCkupqQoRERERERERNAo+qampqamp
+        qampqakAqampqampqampqampqampqamTChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCpCpqQoREREREREREAqpqampqamp
+        qampqakAqampqampqampqampqampqamUChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCgSpqQoREREREREREAqpqampqamp
+        qampqakAqampqampqampqampqampqakuChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCp2pdwoRERERERERCgqpqampqamp
+        qampqakAqampqampqampqampqampqaktChERERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCk+pJgoRERERERERClapqampqamp
+        qampqakAqampqampqampqampqampqak+CjQRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCgippQoRERERERERCoupqampqamp
+        qampqakAqampqampqampqampqampqampCgoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCgGpSAoRERERERERCoipqampqamp
+        qampqakAqampqampqampqampqampqampCgoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCqSpMAoRERERERERChqpqampqamp
+        qampqakAqampqampqampqampqampqampYAoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYWCg6pEwoRERERERERClCpqampqamp
+        qampqakAqampqampqampqampqampqampCQoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYYCj6pOgoRERERERE0Cn2pqampqamp
+        qampqakAqampqampqampqampqampqamplAoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYYCnepRQoYEREREREQCqOpqampqamp
+        qampqakAqampqampqampqampqampqampjAoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYYCqmpPQo0EREREREKCqmpqampqamp
+        qampqakAqampqampqampqampqampqampggoRERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYYCqmpAgoYEREREREKCqmpqampqamp
+        qampqakAqampqampqampqampqampqampIwo0ERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgRCqmpagoREREREREKVqmpqampqamp
+        qampqakAqampqampqampqampqampqampqQoKGBERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgRCqmpaQoREREREREKW6mpqampqamp
+        qampqakAqampqampqampqampqampqampqQoKGBERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhg0CqmpIAo0EREREREKC6mpqampqamp
+        qampqakAqampqampqampqampqampqampqaIKERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgQCqmpcQoREREREREKiKmpqampqamp
+        qampqakAqampqampqampqampqampqampqQsKNBERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgQCqmpmAoYEREREREKSqmpqampqamp
+        qampqakAqampqampqampqampqampqampqWsKERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpbQoREREREREKUKmpqampqamp
+        qampqakAqampqampqampqampqampqampqTgKERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpJAoYERERETQKI6mpqampqamp
+        qampqakAqampqampqampqampqampqampqZ0KERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpmQoYERERERAKqampqampqamp
+        qampqakAqampqampqampqampqampqampqXcKERERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpOQoYEREREQoKqampqampqamp
+        qampqakAqampqampqampqampqampqampqakKNBERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpWgoREREREQoKqampqampqamp
+        qampqakAqampqampqampqampqampqampqakKChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpmwo0NDQREQpVqampqampqamp
+        qampqakAqampqampqampqampqampqampqak1ChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpHgo0NDQREQpeqampqampqamp
+        qampqakAqampqampqampqampqampqampqakLChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpTAoRERERGAohqampqampqamp
+        qampqakAqampqampqampqampqampqampqalaChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKCqmpLwoYEREREQqEqampqampqamp
+        qampqakAqampqampqampqampqampqampqakgChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKFqmpDQoREREREQpKqampqampqamp
+        qampqakAqampqampqampqampqampqampqalUChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKZqmpSQoREREREQoIqampqampqamp
+        qampqakAqampqampqampqampqampqampqakOChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKYKmpnwoYEREREQo+qampqampqamp
+        qampqakAqampqampqampqampqampqampqampChERERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKlqmpoQoYEREREQqpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampCgoRERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKeampCQoRERERCgqpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampCgo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKoKmpcgoRERERCgqpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampZwo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhEKY6mpVQo0ERERCl2pqampqampqamp
+        qampqakAqampqampqampqampqampqampqampmwoRERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKTqmpTQo0ERERCkmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampQQo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKn6mpego0ERERCmupqampqampqamp
+        qampqakAqampqampqampqampqampqampqampnQo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhcKKqmpjQo0ERERCp6pqampqampqamp
+        qampqakAqampqampqampqampqampqampqampLAoYERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhcKZampEAo0ERERCgOpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqQo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKDampCgo0ERERCpypqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqQo0ERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKlKmpCgo0ERERCpGpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqQoKERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKQ6mpCgo0EREYCqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqXkKERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhgKPKmpCgoRERE0Cqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqWwKERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKHqmpCgoRETQKCqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqWkKERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKm6mpCgoRETQKdqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqYIKERERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKmqmpChAYETQKXqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqSwKNBERERERERERERERERERERERERERERERERERERER
+        EREREREREREREREREREREREREREREREREREREREREREREREYFhYKQqmpChEREREKjqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqakKChERERERERERERERERERERERERERERERERERERER
+        ERERERERERERERERERERERERNDQ0NDQ0EREREREREREREREYFhgKUampCjQ0EREKIKmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqakKChEREREREREREREREREREREREQoKChARERERERER
+        ERERERERERERERERERERERERNDQKCgoKNBEREREREREREREYFhgKmampCjQ0ERgKbqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqak1ChERERERERERERERERERERcKCgpmJQoKChYRERER
+        EREREREREREREREREREREREWCgoKNxYKCgoYEREREREREREYFhYKbampChE0ERgKCKmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqalYChERERERERERERERERERKwoiE6mpqak9CgoWERER
+        ERERERERERERERERERERGCsKdZepqampaQoKFhEREREREREYFhYKmKmpChEREREKDqmpqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqamVChYREREREREREREREREYCgupqampqampqZYKERER
+        ERERERERERERERERERERFwpfqampqampqakKChEREREREREYFhYKSqmpCjQREREKqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqakoChYREREREREREREREREKeqmpqSdlXwypqakKChER
+        ERERERERERERERERERERCpOpqakCiZQAqampChERERYWFhYWFhgKS6mpCjQREREKqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqakcChYREREREREREREREREKhqmpdQoKCgpTqamQChER
+        EREREREREREREREREREYCpGpqV0KCgoKkqmphAoRERYWFhYWFhYKf6mpChEREQoKqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqakjCjQREREREREREREREQqPqakkChYRERcKVKmpCgoR
+        ERERERERERERERERETQKgKmpbAoXERgKCj6pIwoRERYWFhYWFhYKbql3ChEREQqFqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampCgoREREREREREREREQo8qamNCjQRGBYKCampeQoR
+        EREREREREREREREREREKjqmpCgoYERERCoipqQoKERYWFhYWFhYKVKkHCjQREQpnqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampCgoRERERERERERERGAo/qakKChgYGBYKiqmpiwoR
+        ERERERERERERERERERgKjKmpCgoRERERCnKpqQoKGBYWFhYWFhgKCKkGCjQREQo8qampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqamphwoRERERERERERERGAqIqakKChYWFhYKiampFQoR
+        EREREREREREREREREREKcKmpCgoYERERCkOpqQoKFhYWFhYWFhgKUKksCjQREQogqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampGwoRERERERERERERNAqDqamECisWFjsKJ6mpCgoR
+        EREREREREREREREREREKhampXwoYEREYCgypqQoYFhYWFhYWFhgKhqkwCjQREQoIqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampIQoRERERERERERERETQKfampfgoWGAoqqal/ChER
+        EREREREREREREREREREYCgepqYAKNDQKHqmpOAoWFhYWFhYWFhgKgamCChERNApIqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampeAoREREREREREREREREKeampqQoKCnqpqakKChER
+        ERERERERERERERERERERCnupqakKCgpeqampCgoWFhYWFhYWFhYKBql8ChEREAo+qampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampbgoREREREREREREREREYCnSpqQoKCmKpqXUKGBER
+        ERERERERERERERERERERFwpxqakKCgpcqal2ChcWFhgYGBgYGBgKd6lFChERCgqpqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampAAoRERERERERERERERERClmpqQoKCmepqQoKGBER
+        ERERERERERERERERERERGAoeqakKCgoeqakKEBYWFhERERERERgKqakfChERCgqpqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqQo0ERERERERERERERgRChmpqQoKCmepqQoKFhER
+        ERERERERERERERERERERGApwqakKCgoeqakKChYYGBEREREREREKqalAChERCnOpqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqQoKFhERERERERERGBYWClepqQoKCmKpqQoKGBE0
+        ERERERERERERERERERERGApwqakKCgoeqakKChYRETQ0NDQ0NDQKqalLChE0ClWpqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqW8KETQ0NDQ0NDQ0NBERClepqQoKCmepqQoKETQQ
+        NDQ0NDQ0NDQ0NDQ0NDQ0EQpwqakKCgoeqakKChg0NBAQEBAQEBAKqalxCgoKCnKpqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqUYKCgoKCgoKCgoKCgoKClupqQoKCmOpqQoKCgoK
+        CgoKCgoKCgoKCgoKCgoKCgpsqakKCgoeqakKCgoKCgoKCgoKCgoKqakgEkMUbW6pqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmepqampqamp
+        qampqampqampqampqampqampqakKCgprqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmepqampqamp
+        qampqampqampqampqampqampqakKCgoeqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmepqaloaWgF
+        qampqampqampqampqampqampqakKCgoeqampqUFqA1Spqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmOpqakKCgpl
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmapqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmOpqakKCgoh
+        qampqampqampqampqampqampqakKCgoeqampqQoKCkapqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmOpqakKCgoh
+        qampqampqampqampqampqampqakKCgoeqampqQoKCkapqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmOpqakKCgov
+        qampqampqampqampqampqampqakKCgoeqampqQoKCkepqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmOpqakKCgov
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmSpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCgmpqakKCgoh
+        qampqampqampqampqampqampqakKCgoeqampqQoKCjepqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCmKpqakKCgoh
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmGpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKClKpqakKCgoh
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmGpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCl6pqakKCgpf
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmGpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCl6pqakKCgpf
+        qampqampqampqampqampqampqakKCgoeqampqQoKCmCpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCk6pqakKCgov
+        qampqampqampqampqampqampqakKCgpcqampqQoKCl2pqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKClipqakKCgpZ
+        qampqampqampqampqampqampqakKCgpaqampqQoKClupqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQoKCk2pqakKCgpW
+        qampqampqampqampqampqampqakKNAokqampqQoQClepqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqRsKCgqpqalVCgoK
+        qampqampqampqampqampqampqT4KEQozqampqQo0ClGpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqSQKEAqpqakeChgK
+        PqmpqampqampqampqampqampqSAKEQo+qampOgo0ClSpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqU8KNAoEqalQChYK
+        UampqampqampqampqampqampqVIKCgqpqampUwoRCgCpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqakKGApNqampCgoK
+        CqmpqampqampqampqampqampqQoKCk6pqampChEKCqmpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqalHChcKSKmpSQor
+        CkGpqampqampqampqampqampLgoYCkqpqalLChYKTKmpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqalFChEKRqmpJgoW
+        CgqpqampqampqampqampqampCgoWCqmpqakKChAKJqmpqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampCgoWCkGpqUIK
+        FwoyqampqampqampqampqalDChYKL6mpqTwKFwpEqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampPQoYCgo+qako
+        CgoKP6mpqampqampqampqQIKKxYKqampQAoWEQomqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqTYKKwoKqamp
+        DDcKCjipqampqampqampLQoWFwo5qak6Cgo7Cjypqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqakKChcKCgCp
+        qakwMQoyqampqampqakzCjQXCjWpqQEKChYKEKmpqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqaktCgoWCgou
+        qampqampqampqampqS8KEBcKCqmpqQoKFgoKqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampJwoKFgoK
+        Ch+pqampqampqakoCgoYFgoKKampKgorCgosqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqRwKChcW
+        CgoKHR4DHyAhIgoKChgXCgojqakkCiUKCiapqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampFQoK
+        FhcKCgoKCgoKCgoRGAoKGampqRoKCgobqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqQIP
+        CgoKEBEREREREQoKChITqampFAoKEhOpqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        CAkKCgoKCgoKCgoLDKmpqakJCg0Oqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampAAECAwQFBqmpqampqQEHqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakAqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqamp
+        qampqakA///////////////////+AP//8AAAAAAAAAAAH////gD//8AAAAAAAAAAAAYP//4A//+AAAAA
+        AAAAAAADAf/+AP//AAAAAAAAAAAAA4Af/gD//wAAAAAAAAAAAAHAH/4A//8AAAAAAAAAAAAB4D/+AP//
+        AAAAAAAAAAAAAfBv/gD//wAAAAAAAAAAAAG4z/4A//8AAAAAAAAAAAABn4/+AP//AAAAAAAAAAAAAY8P
+        /gD//wAAAAAAAAAAAAGGD/4A//8AAAAAAAAAAAABgA/+AP//AAAAAAAAAAAAAYAP/gD//wAAAAAAAAAA
+        AAGAD/4A//8AAAAAAAAAAAABgA/+AP//gAAAAAAAAAAAAYAP/gD//4AAAAAAAAAAAAGAD/4A//+AAAAA
+        AAAAAAABgA/+AP//gAAAAAAAAAAAAYAf/gD//4AAAAAAAAAAAAGAH/4A//+AAAAAAAAAAAABAB/+AP//
+        gAAAAAAAAAAAAQAf/gD//4AAAAAAAAAAAAEAH/4A///AAAAAAAAAAAABAB/+AP//wAAAAAAAAAAAAQAf
+        /gD//8AAAAAAAAAAAAEAH/4A///AAAAAAAAAAAABAB/+AP//wAAAAAAAAAAAAQAf/gD//8AAAAAAAAAA
+        AAMAP/4A///AAAAAAAAAAAADAD/+AP//wAAAAAAAAAAAAwA//gD//+AAAAAAAAAAAAMAP/4A///gAAAA
+        AAAAAAADAD/+AP//4AAAAAAAAAAAAwA//gD//+AAAAAAAAAAAAMAP/4A///gAAAAAAAAAAADAD/+AP//
+        4AAAAAAAAAAAAwA//gD//+AAAAAAAAAAAAMAf/4A///gAAAAAAAAAAADAH/+AP//8AAAAAAAAAAAAwB/
+        /gD///AAAAAAAAAAAAMAf/4A///wAAAAAAAAAAADAH/+AP//8AAAAAAAAAAAAwB//gD///AAAAAAAAAA
+        AAMAf/4A///wAAAAAAAAAAADAH/+AP//8AAAAAAAAAAAAwB//gD///AAAAAAAAAAAAMAf/4A///4AAAA
+        AAAAAAADAP/+AP//+AAAAAAAAAAAAwD//gD///gAAAAAAAAAAAMA//4A///4AAAAAAAAAAADAP/+AP//
+        +AAAAAAAAAAAAwD//gD///gAAAAAAAAAAAMA//4A///4AAAAAAAAAAADAP/+AP//+AAAAAAAAAAAAwD/
+        /gD///wAAAAAAAAAAAMA//4A///8AAAAAAAAAAADAP/+AP///AAAAAAAAAAAAwH//gD///wAAAAAAAAA
+        AAMB//4A///8AAAAAAAAAAADAf/+AP///AAAAAAAAAAAAwH//gD///wAAAAAAAAAAAMB//4A///8AAAA
+        AAAAAAADAf/+AP///gAAAAAAAAAAAwH//gD///4AAAAAAAAAAAMB//4A///+AAAAAAAAAAADAf/+AP//
+        /gAAHgAAADwAAwH//gD///4AAH+AAAD/AAMD//4A///+AADhwAABw4ADA//+AP///gAAwMAAAYGAAwP/
+        /gD///4AAYBgAAMAgAID//4A////AAGAYAADAMACA//+AP///wABgGAAAwDAAgP//gD///8AAYBgAAMA
+        wAID//4A////AAGAYAADAMACA//+AP///wAAwMAAAYGAAgP//gD///8AAOHAAAHDgAID//4A////AABh
+        gAAAwwACB//+AP///wAAYYAAAMMABgf//gD///+AAGGAAADDAAYH//4A////gABhgAAAwwAGB//+AP//
+        /4AAYYAAAMMABgf//gD///+AAGGAAADDAAYH//4A///////h////w//////+AP//////4f///8P/////
+        /gD//////+HD///Dw/////4A///////hw///w8P////+AP//////4cP//8PD/////gD//////+HD///D
+        w/////4A///////hw///w8P////+AP//////4cP//8PD/////gD//////+HD///Dw/////4A///////h
+        w///w8P////+AP//////4cP//8PD/////gD//////+HD///Dw/////4A///////hw///w8P////+AP//
+        ////4cP//8PD/////gD//////+HD///Dw/////4A///////hw///w8P////+AP//////4cP//4PD////
+        /gD//////+HB//+Dg/////4A///////gwf//h4P////+AP//////8OH//4eH/////gD///////Bg//8H
+        B/////4A///////wYP//Dwf////+AP//////+DB//g4P/////gD///////gYP/wcD/////4A///////8
+        HB/4GB/////+AP///////gcP8DA//////gD///////4D/+Bwf/////4A////////AP+AYH/////+AP//
+        /////4AAAMD//////gD////////gAAOD//////4A////////8AAHB//////+AP////////wAHh//////
+        /gD/////////gPz///////4A///////////////////+AP///////////////////gA=
+</value>
+  </data>
+</root>
